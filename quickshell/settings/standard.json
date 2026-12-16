@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "files": {
+  "look": {
+   "below": 24,
+   "material": "schwarz",
+   "pattern": 0,
+   "tint": 0.62,
+   "refraction": 1.3,
+   "frost": 0.35,
+   "dispersion": 1,
+   "shine": 1,
+   "shadow": 0,
+   "fade": 0.1,
+   "edge": -1,
+   "gap": 0
+  },
+  "fx": {
+   "level": 2
+  },
+  "layer": {
+   "on": true,
+   "strength": 0.6,
+   "see": 0.8
+  },
+  "winfx": {
+   "open": true,
+   "close": true
+  },
+  "exhibit": {
+   "workspace": 2,
+   "city": "Oberhausen",
+   "gray": true,
+   "dim": 0.12,
+   "opacity": 0.95,
+   "interval": 2000,
+   "fps": 60,
+   "textSize": 15,
+   "motion": true,
+   "style": "",
+   "glow": 1
+  },
+  "wall": {
+   "monitore": {},
+   "diashow": 0,
+   "mitTheme": true,
+   "proTheme": {
+    "gruvbox": "~/Pictures/wallpapers/gruvbox/fitz-roy-sunset.jpg",
+    "tokyonight": "~/Pictures/wallpapers/tokyonight/tokyo-night-skyline.jpg",
+    "nord": "~/Pictures/wallpapers/nord/ae86-by-the-sea.jpg",
+    "minecraft": "~/Pictures/wallpapers/minecraft/aurora.jpg",
+    "catppuccin": "~/Pictures/wallpapers/catppuccin/cherry-blossom-branch.jpg",
+    "nothing": "~/Pictures/wallpapers/nothing/glyph.png",
+    "matugen": "~/Pictures/wallpapers/matugen/wallhaven-gp8veq_3840x2160.png",
+    "gothic": "~/Pictures/wallpapers/gothic/koelner-dom-im-nebel.jpg"
+   },
+   "fx": {}
+  },
+  "hypr": {
+   "gaps_in": 5,
+   "gaps_out": 20,
+   "rounding": 10,
+   "rounding_power": 2,
+   "border_size": 0,
+   "active_opacity": 1,
+   "inactive_opacity": 1,
+   "dim_inactive": true,
+   "blur": true,
+   "blur_size": 3,
+   "blur_passes": 1,
+   "shadow": false,
+   "animations": true,
+   "kb_layout": "de,us",
+   "follow_mouse": 1,
+   "sensitivity": 0,
+   "natural_scroll": false
+  },
+  "prefs": {
+   "motion.scroll": 1.6,
+   "dateien.schrift": 1,
+   "dateien.start": ""
+  },
+  "dateien": {
+   "modus": "liste",
+   "sortierung": "name",
+   "absteigend": false,
+   "versteckt": false,
+   "vorschau": true,
+   "zoom": 1
+  }
+ },
+ "theme": "clean",
+ "still": false,
+ "wallpaper": "~/Pictures/wallpapers/matugen/wallhaven-gp8veq_3840x2160.png",
+ "name": "Standard (08.12.2026)"
+}

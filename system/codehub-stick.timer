@@ -1,0 +1,10 @@
+# Alle 10 Minuten (und kurz nach dem Anmelden) den Code Hub auf den Stick bringen.
+[Unit]
+Description=A-Shell und Code Hub regelmaessig auf den USB-Stick
+
+[Timer]
+OnStartupSec=3min
+OnUnitActiveSec=10min
+
+[Install]
+WantedBy=timers.target

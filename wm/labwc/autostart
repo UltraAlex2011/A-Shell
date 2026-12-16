@@ -1,0 +1,3 @@
+# A-Shell fuer labwc. Erzeugt von wm/bauen.py
+dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
+"$HOME/.config/quickshell/scripts/start.sh" &

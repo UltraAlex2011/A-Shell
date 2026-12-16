@@ -1,0 +1,4 @@
+[portal]
+DBusName=org.freedesktop.impl.portal.desktop.dateien
+Interfaces=org.freedesktop.impl.portal.FileChooser;
+UseIn=hyprland;niri;sway;mango;labwc;wayfire;

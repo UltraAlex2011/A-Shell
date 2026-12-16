@@ -1,0 +1,12 @@
+#!/bin/sh
+# Write the boot image into the framebuffer until SDDM takes over (a-shell-splash.service, as root).
+# Only reads the finished picture from boot/sync's folder - nothing in it is executed. If the
+# size does not match the framebuffer exactly (different screen), the screen stays as it is.
+f=/usr/local/share/a-shell/boot/splash.bgra
+fb=/sys/class/graphics/fb0
+[ -r "$f" ] && [ -w /dev/fb0 ] && [ -r "$fb/stride" ] || exit 0
+IFS=, read -r _ h < "$fb/virtual_size"
+read -r stride < "$fb/stride"
+[ "$(stat -c %s "$f")" = "$((stride * h))" ] || exit 0
+cat "$f" > /dev/fb0
+exit 0

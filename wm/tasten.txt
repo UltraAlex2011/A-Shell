@@ -1,0 +1,92 @@
+# Eine Tastenbelegung fuer alle Kompositoren ausser Hyprland (dessen
+# Belegung steht in hypr/hyprland.lua und ist das Vorbild hier).
+# wm/bauen.py schreibt daraus die Syntax jedes Kompositors. Kann ein
+# Kompositor eine Aktion nicht, laesst bauen.py die Taste dort weg.
+#
+#   <Tasten> | <Aktion> [Argumente] [| gesperrt] [| wiederholen]
+#
+# Tasten: SUPER SHIFT ALT CTRL + xkb-Name (Return, Space, Left, A, 1,
+# Print, XF86AudioRaiseVolume ...). $Q = ~/.config/quickshell/scripts
+#
+# Aktionen: start <befehl> | ipc <ziel> <funktion> | schliessen | schweben
+#           vollbild | maximieren | zentrieren | teilen
+#           fokus|verschieben|tauschen|groesse <links|rechts|oben|unten>
+#           durchgehen|blaettern <vor|zurueck> | flaeche <n> | schieben <n>
+#           ablage | ablegen
+
+SUPER+Return            | start kitty
+SUPER+Space             | start rofi -show drun
+SUPER+W                 | schliessen
+SUPER+V                 | schweben
+SUPER+F                 | vollbild
+SUPER+M                 | maximieren
+SUPER+C                 | zentrieren
+SUPER+J                 | teilen
+
+# Alles ohne Maus: Pfeile fokussieren, mit SHIFT verschieben, mit ALT
+# tauschen, mit CTRL Groesse aendern
+SUPER+Left              | fokus links
+SUPER+Right             | fokus rechts
+SUPER+Up                | fokus oben
+SUPER+Down              | fokus unten
+SUPER+SHIFT+Left        | verschieben links
+SUPER+SHIFT+Right       | verschieben rechts
+SUPER+SHIFT+Up          | verschieben oben
+SUPER+SHIFT+Down        | verschieben unten
+SUPER+ALT+Left          | tauschen links
+SUPER+ALT+Right         | tauschen rechts
+SUPER+ALT+Up            | tauschen oben
+SUPER+ALT+Down          | tauschen unten
+SUPER+CTRL+Left         | groesse links  | wiederholen
+SUPER+CTRL+Right        | groesse rechts | wiederholen
+SUPER+CTRL+Up           | groesse oben   | wiederholen
+SUPER+CTRL+Down         | groesse unten  | wiederholen
+ALT+Tab                 | durchgehen vor
+ALT+SHIFT+Tab           | durchgehen zurueck
+SUPER+Tab               | blaettern vor
+SUPER+SHIFT+Tab         | blaettern zurueck
+SUPER+minus             | ablage
+SUPER+SHIFT+minus       | ablegen
+
+# Eigene Programme (~/Programme/*/programm.json, "taste") haengt bauen.py
+# selbst an. Arbeitsflaechen 1-10 (Taste 0 = 10) erzeugt bauen.py selbst:
+#   SUPER+<n> flaeche <n>,  SUPER+SHIFT+<n> schieben <n>
+
+XF86AudioRaiseVolume    | start wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+ | gesperrt | wiederholen
+XF86AudioLowerVolume    | start wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-      | gesperrt | wiederholen
+XF86AudioMute           | start wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle | gesperrt
+XF86AudioMicMute        | start wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle | gesperrt
+XF86AudioNext           | start $Q/medien.sh Next      | gesperrt
+XF86AudioPause          | start $Q/medien.sh PlayPause | gesperrt
+XF86AudioPlay           | start $Q/medien.sh PlayPause | gesperrt
+XF86AudioPrev           | start $Q/medien.sh Previous  | gesperrt
+
+SUPER+SHIFT+Space       | ipc launcher toggle
+SUPER+SHIFT+P           | ipc session toggle
+SUPER+SHIFT+W           | ipc wallpaper toggle
+SUPER+SHIFT+D           | ipc dashboard toggle
+SUPER+SHIFT+E           | ipc settings toggle
+SUPER+Z                 | start zen-browser
+SUPER+D                 | start discord
+SUPER+S                 | start spotify-launcher
+ALT+N                   | start $Q/dateien.sh
+
+# Kuerzel der frueheren Shell-Teile (am 29.10.2026 entfernt): belegt, ohne Ziel
+SUPER+SHIFT+G           | ipc gaming toggle
+SUPER+SHIFT+T           | ipc theme toggle
+SUPER+SHIFT+S           | ipc shot auswahl
+SHIFT+Print             | ipc shot bildschirm
+ALT+Print               | ipc shot fenster
+SUPER+SHIFT+R           | ipc rec toggle
+SUPER+SHIFT+ALT+R       | ipc rec bildschirm
+SUPER+SHIFT+N           | ipc notifs toggle
+SUPER+SHIFT+K           | ipc kontrolle toggle
+SUPER+SHIFT+V           | ipc launcher clip
+SUPER+SHIFT+L           | ipc lock lock
+ALT+A                   | ipc atelier toggle
+ALT+M                   | ipc stopify toggle
+ALT+B                   | ipc lexicon toggle
+ALT+Q                   | ipc notes toggle
+ALT+I                   | ipc speed toggle
+ALT+C                   | ipc claude toggle
+ALT+numbersign          | ipc snake toggle

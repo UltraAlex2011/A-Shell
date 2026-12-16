@@ -1,0 +1,38 @@
+:root {
+  --grund: #fbfbfe; --karte: #f0f0f4; --text: #15141a; --leise: #5b5b66;
+  --spur: #d8d8df; --akzent: #d98a00; --fehler: #c50042;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --grund: #1c1b22; --karte: #2b2a33; --text: #fbfbfe; --leise: #a8a8b3;
+    --spur: #42414d; --akzent: #f0a020; --fehler: #ff6a8c;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; width: 360px; max-height: 480px; overflow-y: auto;
+  background: var(--grund); color: var(--text);
+  font: 13px/1.35 system-ui, sans-serif;
+}
+header {
+  display: flex; align-items: baseline; justify-content: space-between;
+  padding: 12px 14px 8px;
+}
+h1 { margin: 0; font-size: 15px; font-weight: 650; }
+#gesamt { color: var(--leise); font-variant-numeric: tabular-nums; }
+main { display: grid; gap: 6px; padding: 0 8px 8px; }
+.eintrag { background: var(--karte); border-radius: 8px; padding: 9px 10px; }
+.kopf { display: flex; gap: 8px; align-items: center; }
+.name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 550; }
+.info { color: var(--leise); margin-top: 3px; font-variant-numeric: tabular-nums; }
+.fehler .info { color: var(--fehler); }
+.spur { height: 4px; border-radius: 2px; background: var(--spur); margin-top: 7px; overflow: hidden; }
+.balken { height: 100%; background: var(--akzent); transition: width .4s linear; }
+.knoepfe { display: flex; gap: 4px; margin-top: 7px; }
+button {
+  font: inherit; color: var(--text); background: transparent; border: 1px solid var(--spur);
+  border-radius: 6px; padding: 3px 9px; cursor: pointer;
+}
+button:hover { background: var(--spur); }
+button.x { border: 0; padding: 0 5px; color: var(--leise); font-size: 15px; line-height: 1; }
+#leer { color: var(--leise); text-align: center; padding: 18px 20px 26px; margin: 0; }

@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!-- A-Shell fuer labwc. Erzeugt von wm/bauen.py aus rc.vorlage.xml,
+     wm/tasten.txt und dem Theme - bei jedem Themewechsel neu.
+     labwc stapelt Fenster (kein Kacheln) und kennt keine Animationen. -->
+<labwc_config>
+  <core>
+    <gap>@@RAND_SEITE@@</gap>
+  </core>
+  <theme>
+    <cornerRadius>@@ECKEN@@</cornerRadius>
+    <dropShadows>@@SCHATTEN_JANEIN@@</dropShadows>
+  </theme>
+  <desktops number="10"/>
+  <focus>
+    <followMouse>no</followMouse>
+  </focus>
+  <keyboard>
+    <repeatRate>40</repeatRate>
+    <repeatDelay>300</repeatDelay>
+@@TASTEN@@
+  </keyboard>
+  <mouse>
+    <context name="Frame">
+      <mousebind button="W-Left" action="Drag"><action name="Move"/></mousebind>
+      <mousebind button="W-Right" action="Drag"><action name="Resize"/></mousebind>
+    </context>
+  </mouse>
+  <windowRules>
+    <!-- Keine Titelleisten vom Kompositor - wie in den anderen WMs -->
+    <windowRule identifier="*" serverDecoration="no" />
+  </windowRules>
+</labwc_config>

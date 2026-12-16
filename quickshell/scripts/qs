@@ -1,0 +1,43 @@
+#!/bin/sh
+# quickshell aus der eingefrorenen Laufzeit (scripts/laufzeit-einfrieren.py).
+# Gibt es keine, das vom System - falls es das noch gibt.
+# Der Loader-Aufruf mit --library-path gilt nur fuer diesen einen Prozess;
+# was die Shell startet, sieht die eingefrorenen Bibliotheken nicht.
+LZ="$HOME/.local/share/quickshell-laufzeit/aktuell"
+# Der Loader liegt je nach Distro woanders (Arch /usr/lib, Gentoo /lib64).
+# QS_OHNE_LAUFZEIT=1 (install.sh setzt das ausserhalb von Arch): die
+# eingefrorenen Arch-Bibliotheken passen nicht zu jeder glibc.
+# install.sh legt ausserhalb von Arch diese Markierung an (gilt auch, wenn
+# die Sitzung die Umgebungsvariable nicht kennt)
+[ -e "$HOME/.config/a-shell/ohne-laufzeit" ] && QS_OHNE_LAUFZEIT=1
+# Speicher (gilt fuer jede Instanz: Shell, Desk, Stopify, Dateien ...):
+# Steckt nur NVIDIA im Rechner, nur den NVIDIA-EGL-Treiber laden. libglvnd
+# laedt sonst zusaetzlich Mesa samt LLVM (~7 MB je Instanz, gemessen), die
+# nie benutzt werden. Sitzt daneben eine AMD- oder Intel-Karte (Laptop,
+# zweite Karte), waehlt glvnd wie gewohnt selbst - die Shell zeichnet dann
+# auf der Karte des Kompositors und weckt die NVIDIA-Karte nicht.
+NV_EGL=/usr/share/glvnd/egl_vendor.d/10_nvidia.json
+nur_nvidia() {
+    [ -e /dev/nvidiactl ] && [ -e "$NV_EGL" ] || return 1
+    for v in /sys/class/drm/card[0-9]*/device/vendor; do
+        [ "$(cat "$v" 2>/dev/null)" = 0x10de ] || return 1
+    done
+}
+if [ -z "$__EGL_VENDOR_LIBRARY_FILENAMES" ] && nur_nvidia; then
+    export __EGL_VENDOR_LIBRARY_FILENAMES="$NV_EGL"
+fi
+# glibc gibt grosse, kurzlebige Puffer (entpackte Wallpaper, Bild-Threads) sonst nicht ans System zurueck:
+# feste mmap-Schwelle, frueh zurueckgeben, wenige Arenen. Gemessen 30.11. (Pruefstand, wie start.sh):
+# nach einmal Dashboard auf/zu 494 -> 455 MB.
+# Andere libc (musl) ignorieren die Variablen harmlos.
+export MALLOC_MMAP_THRESHOLD_="${MALLOC_MMAP_THRESHOLD_:-131072}"
+export MALLOC_TRIM_THRESHOLD_="${MALLOC_TRIM_THRESHOLD_:-131072}"
+export MALLOC_ARENA_MAX="${MALLOC_ARENA_MAX:-2}"
+LOADER=
+for l in /usr/lib/ld-linux-x86-64.so.2 /lib64/ld-linux-x86-64.so.2 /usr/lib64/ld-linux-x86-64.so.2; do
+    [ -x "$l" ] && { LOADER=$l; break; }
+done
+if [ -z "$QS_OHNE_LAUFZEIT" ] && [ -x "$LZ/bin/quickshell" ] && [ -n "$LOADER" ]; then
+    exec "$LOADER" --library-path "$LZ/lib" "$LZ/bin/quickshell" "$@"
+fi
+exec quickshell "$@"

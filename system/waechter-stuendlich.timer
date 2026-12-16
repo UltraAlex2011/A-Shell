@@ -1,0 +1,11 @@
+# Hintertueren, getarnte Befehle, Downloads - kurz nach der Anmeldung, dann stuendlich
+[Unit]
+Description=A-Shell Waechter stuendlich
+
+[Timer]
+OnStartupSec=2min
+OnUnitActiveSec=1h
+Unit=waechter@stuendlich.service
+
+[Install]
+WantedBy=timers.target

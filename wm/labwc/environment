@@ -1,0 +1,5 @@
+# A-Shell fuer labwc. Erzeugt von wm/bauen.py
+XKB_DEFAULT_LAYOUT=de
+XDG_CURRENT_DESKTOP=labwc:wlroots
+QT_QPA_PLATFORM=wayland
+GTK_USE_PORTAL=1

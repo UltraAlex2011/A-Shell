@@ -1,0 +1,13 @@
+# A-Shell boot image between GRUB and login (boot/install sets it up)
+[Unit]
+Description=A-Shell Bootbild
+DefaultDependencies=no
+After=systemd-vconsole-setup.service
+Before=sysinit.target display-manager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/lib/a-shell/splash
+
+[Install]
+WantedBy=sysinit.target

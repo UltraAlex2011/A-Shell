@@ -1,0 +1,39 @@
+# A-Shell fuer Sway. Erzeugt von wm/bauen.py aus config.vorlage,
+# wm/tasten.txt und dem Theme - bei jedem Themewechsel neu.
+# Sway kennt keine Fenster-Animationen; Farben, Ecken (SwayFX) und
+# Tasten sind wie in den anderen Kompositoren.
+
+set $mod Mod4
+floating_modifier $mod normal
+
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP SWAYSOCK
+exec $HOME/.config/quickshell/scripts/start.sh
+
+input type:keyboard {
+    xkb_layout de
+    repeat_delay 300
+    repeat_rate 40
+}
+input type:touchpad {
+    tap enabled
+    natural_scroll enabled
+}
+
+default_border pixel @@RAHMEN@@
+default_floating_border pixel @@RAHMEN@@
+gaps inner @@LUECKE@@
+gaps outer @@RAND_SEITE@@
+gaps top @@RAND_OBEN@@
+# Kante                 Rahmen         Hintergrund  Text         Indikator    Kind-Rahmen
+client.focused          @@AKTIV_A@@ @@FLAECHE@@ @@TEXT@@ @@AKTIV_B@@ @@AKTIV_A@@
+client.unfocused        @@INAKTIV@@ @@FLAECHE@@ @@TEXT@@ @@INAKTIV@@ @@INAKTIV@@
+client.focused_inactive @@INAKTIV@@ @@FLAECHE@@ @@TEXT@@ @@INAKTIV@@ @@INAKTIV@@
+
+# SwayFX: runde Ecken, Schatten, Blur. bauen.py schreibt swayfx.conf nur,
+# wenn SwayFX gewaehlt wurde; fehlt sie, uebergeht Sway das include.
+include $HOME/.config/sway/swayfx.conf
+
+bindsym $mod+button4 workspace prev_on_output
+bindsym $mod+button5 workspace next_on_output
+
+@@TASTEN@@

@@ -1,0 +1,7 @@
+# Zen-Erweiterungen (Datei = <id>.xpi, so erwartet Zen sie im Profilordner extensions/)
+uBlock0@raymondhill.net                 uBlock Origin
+addon@darkreader.org                    Dark Reader
+{242af0bb-db11-4734-b7a0-61cb8a9b20fb}  Malwarebytes Browser Guard
+{458160b9-32eb-4f4c-87d1-89ad3bdeb9dc}  YouTube Anti Translate
+{91aa3897-2634-4a8a-9092-279db23a7689}  Zen Internet
+{6264a8a7-6423-437c-8459-6f6c39526684}  Grid Lines 4k Animated (Theme, aus)

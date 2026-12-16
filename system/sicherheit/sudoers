@@ -1,0 +1,9 @@
+# A-Shell Sicherheit (system/sicherheit.sh -> /etc/sudoers.d/10-a-shell)
+# Eigenes Pseudo-Terminal: ein Programm unter sudo kann nicht ins Terminal
+# des Aufrufers zurueckschreiben
+Defaults use_pty
+# Passwort nach 5 Minuten wieder fragen, hoechstens 3 Versuche
+Defaults timestamp_timeout=5
+Defaults passwd_tries=3
+# Jeder sudo-Aufruf wird protokolliert
+Defaults logfile=/var/log/sudo.log

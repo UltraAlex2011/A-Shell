@@ -1,0 +1,6 @@
+module qs.design
+DesignScene 1.0 DesignScene.qml
+DesignFx 1.0 DesignFx.qml
+DcHost 1.0 DcHost.qml
+NativeSurface 1.0 NativeSurface.qml
+LockScreen 1.0 LockScreen.qml

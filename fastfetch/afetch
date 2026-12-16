@@ -1,0 +1,103 @@
+#!/bin/sh
+# -*- mode: python -*-
+# Starts itself with the shell's frozen Python (scripts/py) - so a
+# Python update from Arch does not touch afetch.
+''''exec "$HOME/.config/quickshell/scripts/py" "$0" "$@" # '''
+"""A metal ASCII art and a few system infos, all in one single color.
+
+On the left a random picture from fastfetch/metal (sources in metal/QUELLEN.md), on the right the
+infos from fetchinfo.py. Color: white or the theme's accent (afetch.farbe in the
+settings: "weiss" or "theme"); keys are dimmed in the same color.
+If neither fits into the window, afetch prints nothing at all. Without a terminal it stays quiet.
+
+    afetch              random picture (or afetch.bild from the settings)
+    afetch <name>       a specific picture
+    afetch --liste      all pictures with their size
+"""
+import json
+import os
+import random
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+METAL = os.path.join(ROOT, "fastfetch", "metal")
+sys.path.insert(0, os.path.join(ROOT, "art"))
+sys.path.insert(0, os.path.join(ROOT, "fastfetch"))
+import art        # noqa: E402
+import fetchinfo  # noqa: E402
+import gpu        # noqa: E402
+
+GAP = 5
+R = "\033[m"
+
+
+def bilder():
+    """{name: lines} of all pictures in metal/."""
+    out = {}
+    for datei in sorted(os.listdir(METAL)):
+        if datei.endswith(".txt"):
+            with open(os.path.join(METAL, datei), encoding="utf-8") as f:
+                out[datei[:-4]] = [z.rstrip() for z in f.read().rstrip("\n").split("\n")]
+    return out
+
+
+def einstellung(key, standard):
+    try:
+        with open(gpu.SETTINGS) as f:
+            return json.load(f).get(key) or standard
+    except (OSError, ValueError, AttributeError):
+        return standard
+
+
+def farbe():
+    """SGR code of the one color: white or the theme's accent (palette number)."""
+    if einstellung("afetch.farbe", "weiss") == "theme":
+        return f"38;5;{art.STOPS[art.theme_now()][0]}"
+    return "38;2;255;255;255"
+
+
+def main(argv):
+    alle = bilder()
+    if "--liste" in argv:
+        for name, z in alle.items():
+            print(f"{name:<16}{max(map(len, z))}×{len(z)}")
+        return
+    if not sys.stdout.isatty():
+        return                    # scripts, pipes, ssh commands: print nothing
+    try:
+        cols, lines = os.get_terminal_size(sys.stdout.fileno())
+    except OSError:
+        return
+
+    f = farbe()
+    kopf = fetchinfo.kopf()
+    felder = fetchinfo.felder()
+    kw = max(len(k) for k, _ in felder) + 3
+    breite = max(len(kopf), *(kw + len(v) for _, v in felder))
+    info = [f"\033[1;{f}m{kopf}{R}", f"\033[2;{f}m{'─' * len(kopf)}{R}"]
+    info += [f"\033[2;{f}m{k:<{kw}}{R}\033[{f}m{v}{R}" for k, v in felder]
+
+    passt = {k: v for k, v in alle.items()
+             if 1 + max(map(len, v)) + GAP + breite <= cols and max(len(v), len(info)) + 2 < lines}
+    if not passt:
+        return                    # too little room: better nothing than half a picture
+    name = argv[0] if argv and argv[0] in passt else einstellung("afetch.bild", "zufall")
+    if name not in passt:
+        name = random.choice(sorted(passt))
+    bild = passt[name]
+    bw = max(map(len, bild))
+
+    rows = max(len(bild), len(info))
+    oben_b = (rows - len(bild)) // 2
+    oben_i = (rows - len(info)) // 2
+    out = [""]
+    for i in range(rows):
+        b = bild[i - oben_b] if 0 <= i - oben_b < len(bild) else ""
+        t = info[i - oben_i] if 0 <= i - oben_i < len(info) else ""
+        links = f" \033[{f}m{b}{R}" + " " * (bw - len(b) + GAP)
+        out.append((links + t).rstrip())
+    sys.stdout.write("\n".join(out) + "\n\n")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

@@ -1,0 +1,3 @@
+#!/bin/sh
+# tresor neu|auf|zu|passwort|liste ... - dieselbe tresor.py wie im Dateimanager
+exec "$HOME/.config/quickshell/scripts/py" "$HOME/.config/quickshell/dateien/tresor.py" "$@"

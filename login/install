@@ -1,0 +1,25 @@
+#!/bin/sh
+# Anmeldebildschirm einrichten (als root: sudo login/install, entfernen: sudo login/install --weg)
+#   - the theme folder /usr/share/sddm/themes/a-shell belongs to the user: on every theme change
+#     login/sync rewrites colors, art and wallpaper there without sudo
+#   - /etc/sddm.conf.d/10-a-shell.conf selects the theme; the old leftover "quickshell" is removed
+set -eu
+[ "$(id -u)" = 0 ] || { echo "Please run with sudo: sudo $0"; exit 1; }
+NUTZER="${SUDO_USER:-}"
+[ -n "$NUTZER" ] && [ "$NUTZER" != root ] || { echo "Bitte per sudo als normaler Nutzer starten."; exit 1; }
+HIER="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+DIR=/usr/share/sddm/themes/a-shell
+CONF=/etc/sddm.conf.d/10-a-shell.conf
+
+if [ "${1:-}" = "--weg" ]; then
+    rm -rf "$DIR" "$CONF"
+    echo "Login screen removed (SDDM uses its default theme again)."
+    exit 0
+fi
+command -v sddm >/dev/null || { echo "SDDM is not installed."; exit 1; }
+rm -rf /usr/share/sddm/themes/quickshell /etc/sddm.conf.d/10-quickshell.conf
+mkdir -p "$DIR" /etc/sddm.conf.d
+chown "$NUTZER:" "$DIR"
+printf '# A-Shell (login/install)\n[Theme]\nCurrent=a-shell\n' > "$CONF"
+sudo -u "$NUTZER" -H env XDG_RUNTIME_DIR="/run/user/$(id -u "$NUTZER")" "$HIER/sync" && echo "  Theme geschrieben"
+echo "Login screen set up. You will see it the next time you log out or restart."

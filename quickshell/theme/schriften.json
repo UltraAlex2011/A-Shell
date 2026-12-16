@@ -1,0 +1,21 @@
+{
+ "_info": "Fonts per theme - one place for the shell, login, kitty and programs. ui = interface (gewicht = its default weight, punkt = size in programs, otherwise 11), mono = terminal/code, zier = big numbers and titles. statt = which font of the old design is replaced by which (schriften/umstellen.py). Files in schriften/ (OFL).",
+ "tokyonight": { "ui": "Chakra Petch", "gewicht": 500, "mono": "Fira Code", "zier": "Orbitron",
+                 "statt": { "Share Tech Mono": "Chakra Petch", "JetBrains Mono": "Fira Code", "Silkscreen": "Chakra Petch" } },
+ "gruvbox":    { "ui": "IBM Plex Mono", "gewicht": 500, "mono": "IBM Plex Mono", "zier": "IBM Plex Mono",
+                 "statt": { "JetBrains Mono": "IBM Plex Mono" } },
+ "nord":       { "ui": "Manrope", "gewicht": 500, "mono": "Source Code Pro", "zier": "Manrope",
+                 "statt": { "Inter": "Manrope", "JetBrains Mono": "Source Code Pro" } },
+ "minecraft":  { "ui": "Pixelify Sans", "gewicht": 500, "mono": "Monocraft", "zier": "Pixelify Sans",
+                 "statt": { "Silkscreen": "Pixelify Sans", "JetBrains Mono": "Monocraft" } },
+ "catppuccin": { "ui": "Nunito", "gewicht": 600, "mono": "Victor Mono", "zier": "Nunito",
+                 "statt": { "Inter": "Nunito", "JetBrains Mono": "Victor Mono" } },
+ "gothic":     { "ui": "Cormorant Garamond", "gewicht": 600, "punkt": 12, "mono": "Courier Prime", "zier": "Cinzel",
+                 "statt": { "Cinzel": "Cormorant Garamond", "JetBrains Mono": "Courier Prime" } },
+ "nothing":    { "ui": "Space Grotesk", "gewicht": 500, "mono": "Space Mono", "zier": "Doto",
+                 "statt": { "Space Mono": "Space Grotesk", "JetBrains Mono": "Space Mono" } },
+ "matugen":    { "ui": "Google Sans Flex", "gewicht": 500, "mono": "Google Sans Code", "zier": "Google Sans Flex",
+                 "statt": { "Inter": "Google Sans Flex", "JetBrains Mono": "Google Sans Code" } },
+ "clean":      { "ui": "Google Sans Flex", "gewicht": 500, "mono": "Google Sans Code", "zier": "Google Sans Flex",
+                 "statt": { "Inter": "Google Sans Flex", "JetBrains Mono": "Google Sans Code" } }
+}

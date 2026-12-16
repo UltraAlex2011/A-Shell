@@ -1,0 +1,63 @@
+#!/bin/sh
+# Bootbild einrichten (als root: sudo boot/install, entfernen: sudo boot/install --weg)
+#   - the folder /usr/local/share/a-shell/boot belongs to the user: on every theme change boot/sync
+#     rewrites the GRUB theme and the splash there without sudo
+#   - GRUB_THEME in /etc/default/grub, full resolution, blinking cursor off at start, new grub.cfg
+#   - a-shell-splash.service shows the picture from the start of systemd until SDDM
+# Before that, /etc/default/grub is backed up to /etc/default/grub.vor-a-shell-boot.
+set -eu
+[ "$(id -u)" = 0 ] || { echo "Please run with sudo: sudo $0"; exit 1; }
+NUTZER="${SUDO_USER:-}"
+[ -n "$NUTZER" ] && [ "$NUTZER" != root ] || { echo "Bitte per sudo als normaler Nutzer starten."; exit 1; }
+HIER="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+DIR=/usr/local/share/a-shell/boot
+GRUB=/etc/default/grub
+THEME="$DIR/theme.txt"
+CURSOR=vt.global_cursor_default=0
+
+grub_neu() {
+    command -v grub-mkconfig >/dev/null && [ -d /boot/grub ] || return 0
+    grub-mkconfig -o /boot/grub/grub.cfg >/dev/null 2>&1 && echo "  GRUB rewritten" || echo "  ! grub-mkconfig reported an error"
+}
+
+if [ "${1:-}" = "--weg" ]; then
+    systemctl disable a-shell-splash.service >/dev/null 2>&1 || true
+    rm -f /etc/systemd/system/a-shell-splash.service /usr/local/lib/a-shell/splash
+    rmdir /usr/local/lib/a-shell 2>/dev/null || true
+    if [ -f "$GRUB" ]; then
+        sed -i "\|^GRUB_THEME=\"$THEME\"|d" "$GRUB"
+        sed -i "s| $CURSOR||" "$GRUB"
+        sed -i 's|^GRUB_GFXMODE=[0-9]*x[0-9]*,auto$|GRUB_GFXMODE=auto|' "$GRUB"
+        grub_neu
+    fi
+    rm -rf "$DIR"
+    rmdir /usr/local/share/a-shell 2>/dev/null || true
+    echo "Bootbild entfernt."
+    exit 0
+fi
+
+mkdir -p "$DIR"
+chown "$NUTZER:" "$DIR"
+install -Dm755 "$HIER/splash" /usr/local/lib/a-shell/splash
+install -Dm644 "$HIER/a-shell-splash.service" /etc/systemd/system/a-shell-splash.service
+systemctl daemon-reload
+systemctl enable a-shell-splash.service >/dev/null 2>&1 && echo "  splash service on"
+
+# Create the image and theme as the user (the shell's frozen Python and Quickshell)
+sudo -u "$NUTZER" -H env XDG_RUNTIME_DIR="/run/user/$(id -u "$NUTZER")" "$HIER/sync" && echo "  Bootbild gerendert"
+
+if [ -f "$GRUB" ]; then
+    [ -f "$GRUB.vor-a-shell-boot" ] || cp "$GRUB" "$GRUB.vor-a-shell-boot"
+    sed -i '/^#\?GRUB_THEME=/d' "$GRUB"
+    echo "GRUB_THEME=\"$THEME\"" >> "$GRUB"
+    # Full screen resolution, otherwise GRUB often picks 1024x768 and the picture gets small
+    if [ -r /sys/class/graphics/fb0/virtual_size ] && grep -q '^GRUB_GFXMODE=auto$' "$GRUB"; then
+        IFS=, read -r w h < /sys/class/graphics/fb0/virtual_size
+        sed -i "s|^GRUB_GFXMODE=auto$|GRUB_GFXMODE=${w}x${h},auto|" "$GRUB"
+    fi
+    grep -q "$CURSOR" "$GRUB" || sed -i "s|^\(GRUB_CMDLINE_LINUX_DEFAULT=\".*\)\"|\1 $CURSOR\"|" "$GRUB"
+    grub_neu
+else
+    echo "  ! no GRUB found - only the splash is set up"
+fi
+echo "Boot image set up. You will see it on the next reboot."

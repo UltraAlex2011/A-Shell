@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=A-Shell
+Description=Anmeldung aus dem Claude-Design (<Theme>Anmeldung), nativ uebersetzt
+Author=ultraalex2011
+License=MIT (Schriften: OFL, siehe fonts/)
+Type=sddm-theme
+Version=2.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=a-shell
+Theme-API=2.0
+QtVersion=6

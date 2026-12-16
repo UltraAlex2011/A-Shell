@@ -1,0 +1,8 @@
+# Beim Einstecken des Sticks (udev-Regel aus system/stick-einrichten.sh) den Stick
+# auf den Stand von ~/A-Shell bringen. Nutzerdienst, verlinkt von verlinken.sh.
+[Unit]
+Description=A-Shell auf den USB-Stick bringen
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/quickshell/scripts/py %h/A-Shell/stick.py --auto

@@ -1,0 +1,6 @@
+# Benachrichtigungen sind aus: die Shell (quickshell/shell.qml) nimmt sie an
+# und verwirft sie. Diese Datei verdeckt die Aktivierung von dunst o. ae.,
+# damit auch bei einem Shell-Neustart kein anderer Dienst Meldungen zeigt.
+[D-BUS Service]
+Name=org.freedesktop.Notifications
+Exec=/bin/false

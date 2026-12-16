@@ -1,0 +1,4 @@
+#!/bin/sh
+# Turbo im Terminal: turbo URL [ordner|datei]  → turbo.py
+A="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+exec "$A/quickshell/scripts/py" "$A/turbo/turbo.py" "$@"

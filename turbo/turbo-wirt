@@ -1,0 +1,4 @@
+#!/bin/sh
+# Von Zen gestartet (Native Messaging); Zens eigene Argumente werden ignoriert.
+A="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+exec "$A/quickshell/scripts/py" "$A/turbo/turbo.py" --host

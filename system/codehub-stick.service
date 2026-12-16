@@ -1,0 +1,10 @@
+# Code Hub (~/CodeHub, samt 05_Spiele/) still auf den USB-Stick spiegeln, sofern
+# er steckt. Ausgeloest von codehub-stick.timer; verlinkt von verlinken.sh.
+[Unit]
+Description=A-Shell und Code Hub auf den USB-Stick spiegeln
+
+[Service]
+Type=oneshot
+Nice=10
+IOSchedulingClass=idle
+ExecStart=%h/.config/quickshell/scripts/py %h/A-Shell/stick.py --still

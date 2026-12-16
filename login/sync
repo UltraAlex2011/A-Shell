@@ -1,0 +1,93 @@
+#!/bin/sh
+# -*- mode: python -*-
+''''exec "$HOME/.config/quickshell/scripts/py" "$0" "$@" # '''
+"""Update the login screen: frame (theme/), the translated design scenes of all themes
+(design/<theme>, plus DcHost/Dc/Css/DesignFx from quickshell/design), fonts, theme.conf (which
+theme) and the wallpaper are written into the SDDM theme folder. Usage: login/sync [theme] (art/art.py sync
+calls this on every theme change). Without a set-up folder (login/install) nothing happens.
+"""
+import glob
+import os
+import shutil
+import sys
+
+HERE = os.path.dirname(os.path.realpath(__file__))
+ROOT = os.path.dirname(HERE)
+DEST = os.environ.get("A_SHELL_LOGIN_DIR", "/usr/share/sddm/themes/a-shell")   # different folder, only for testing
+sys.path.insert(0, os.path.join(ROOT, "art"))
+import art  # noqa: E402
+
+DESIGN = os.path.join(ROOT, "quickshell", "design")
+LAUFZEIT = ("DcHost.qml", "Dc.js", "Css.js", "DesignFx.qml")       # runtime of the design scenes
+
+
+def copy_if_changed(src, dst):
+    try:
+        s, d = os.stat(src), os.stat(dst)
+        if s.st_size == d.st_size and int(s.st_mtime) <= int(d.st_mtime):
+            return
+    except OSError:
+        pass
+    shutil.copyfile(src, dst)
+
+
+def write(path, text):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(tmp, path)
+
+
+def main():
+    if not os.access(DEST, os.W_OK) or not (art.real_home() or "A_SHELL_LOGIN_DIR" in os.environ):
+        return
+    theme = sys.argv[1] if len(sys.argv) > 1 else art.theme_now()
+    for name in ("Main.qml", "metadata.desktop"):
+        copy_if_changed(os.path.join(HERE, "theme", name), os.path.join(DEST, name))
+    for name in LAUFZEIT:
+        copy_if_changed(os.path.join(DESIGN, name), os.path.join(DEST, name))
+    for t in art.THEMES:
+        src, dst = os.path.join(HERE, "design", t), os.path.join(DEST, "design", t)
+        os.makedirs(dst, exist_ok=True)
+        for name in ("Scene.qml", "logic.js"):
+            copy_if_changed(os.path.join(src, name), os.path.join(dst, name))
+        # Surface.qml takes DcHost from the theme folder here instead of from the shell's qs.design module
+        with open(os.path.join(src, "Surface.qml"), encoding="utf-8") as f:
+            surface = f.read().replace("import qs.design", 'import "../.."')
+        write(os.path.join(dst, "Surface.qml"), surface)
+    os.makedirs(os.path.join(DEST, "fonts"), exist_ok=True)
+    fonts = []
+    schriften = os.path.join(ROOT, "quickshell", "schriften")
+    for src in sorted(glob.glob(os.path.join(schriften, "*.ttf")) + glob.glob(os.path.join(schriften, "statisch", "*.ttf"))):
+        if "NotoSansJP" in src:
+            continue
+        copy_if_changed(src, os.path.join(DEST, "fonts", os.path.basename(src)))
+        fonts.append(os.path.basename(src))
+    for src in glob.glob(os.path.join(schriften, "OFL-*.txt")):
+        copy_if_changed(src, os.path.join(DEST, "fonts", os.path.basename(src)))
+
+    # the theme's wallpaper (the path is in ~/.local/state/quickshell/wallpaper)
+    bild = ""
+    try:
+        with open(os.path.join(art.STATE, "wallpaper")) as f:
+            quelle = f.read().strip()
+        if os.path.isfile(quelle):
+            bild = "background" + os.path.splitext(quelle)[1].lower()
+            for alt in glob.glob(os.path.join(DEST, "background.*")):
+                if os.path.basename(alt) != bild:
+                    os.remove(alt)
+            copy_if_changed(quelle, os.path.join(DEST, bild))
+            shutil.copystat(quelle, os.path.join(DEST, bild))
+    except OSError:
+        pass
+
+    conf = {"theme": theme, "fonts": ",".join(fonts), "background": bild}
+    write(os.path.join(DEST, "theme.conf"), "[General]\n# Written by login/sync - do not edit by hand\n"
+          + "".join("%s=%s\n" % kv for kv in conf.items()))
+    alt = os.path.join(DEST, "art.js")
+    if os.path.exists(alt):
+        os.remove(alt)
+
+
+if __name__ == "__main__":
+    main()

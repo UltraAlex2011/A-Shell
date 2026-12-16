@@ -1,0 +1,3243 @@
+[
+ {
+  "id": "tokyonight",
+  "name": "Tokyo Night",
+  "sub": "Control room with light",
+  "c": {
+   "bg": "#07080f",
+   "card": "#081327",
+   "line": "#3c4658",
+   "tx": "#c2cad2",
+   "hi": "#e6f4ff",
+   "dim": "#a4bcc6",
+   "acc": "#7dcfff",
+   "acc2": "#bb9af7",
+   "warn": "#ff007c"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#07080f",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#030712",
+    "use": "Panels, island content, menus",
+    "cr": "1,0 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#081327",
+    "use": "Tiles and module windows",
+    "cr": "1,1 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#3c4658",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "2,1 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#c2cad2",
+    "use": "Body text and values",
+    "cr": "12,1 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#e6f4ff",
+    "use": "Headings, big numbers",
+    "cr": "17,8 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#a4bcc6",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "10,1 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#7dcfff",
+    "use": "Selection, focus, active switches",
+    "cr": "11,7 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#bb9af7",
+    "use": "Second data series, histories",
+    "cr": "8,6 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#ff007c",
+    "use": "Errors, critical values, recording",
+    "cr": "5,3 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#7aa2f7",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#7dcfff",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#c0caf5",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#b4f9f8",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#2ac3de",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#ff007c",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#bb9af7",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#8990b1",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#1a1b26",
+   "prompt": "#7aa2f7",
+   "path": "#7dcfff",
+   "cmd": "#c0caf5",
+   "exec": "#b4f9f8",
+   "ok": "#2ac3de",
+   "err": "#ff007c",
+   "warn": "#bb9af7",
+   "com": "#8990b1"
+  },
+  "x20": [
+   "#2c1030",
+   "#1c2d48",
+   "#2a3a66",
+   "#4b6068",
+   "#2a5f9e",
+   "#565f89",
+   "#636c7f",
+   "#4f76a3",
+   "#4d808a",
+   "#607dbd",
+   "#3195ab",
+   "#9d7cd8",
+   "#c779d0",
+   "#8a98a8",
+   "#639dc3",
+   "#4f9fd8",
+   "#a8adc7",
+   "#94b5fa",
+   "#94dcec",
+   "#b4e3ff"
+  ],
+  "info": {
+   "vorbild": "Tokyo-Night-Farbschema",
+   "bild": "Control room at night, light behind glass",
+   "rahmen": "Slanted corners, tabs, chaser lights",
+   "uhr": "Orbitron with seconds ruler",
+   "login": "Karussell",
+   "deko": "Lineale, Hex-Strom, Fadenkreuze",
+   "stimmung": "technical · cool · precise",
+   "licht": "Light behind glass, chaser lights"
+  },
+  "stat": {
+   "pal": "210",
+   "avg": "10,9 : 1",
+   "aa": "18 / 18",
+   "temp": "cool",
+   "mode": "dark",
+   "hue": "202°",
+   "aaW": "width: 100%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#07080f"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#030712"
+   },
+   {
+    "n": "Karte",
+    "hex": "#081327"
+   },
+   {
+    "n": "Linie",
+    "hex": "#3c4658"
+   },
+   {
+    "n": "Text",
+    "hex": "#c2cad2"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#e6f4ff"
+   },
+   {
+    "n": "Muted",
+    "hex": "#a4bcc6"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#7dcfff"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#bb9af7"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#ff007c"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#7aa2f7"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#7dcfff"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#c0caf5"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#b4f9f8"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#2ac3de"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#ff007c"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#bb9af7"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#8990b1"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "12,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "11,2",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "17,8",
+      "lv": "AAA"
+     },
+     {
+      "r": "18,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "16,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "10,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,3",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "11,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "11,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,8",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "8,6",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,0",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "5,3",
+      "lv": "AA"
+     },
+     {
+      "r": "5,3",
+      "lv": "AA"
+     },
+     {
+      "r": "4,9",
+      "lv": "AA"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Orbitron",
+   "hw": 700,
+   "b": "Chakra Petch",
+   "bw": 400,
+   "n": "Orbitron",
+   "nw": 700,
+   "m": "Chakra Petch"
+  },
+  "r": 2
+ },
+ {
+  "id": "gruvbox",
+  "name": "Gruvbox",
+  "sub": "btop im Terminal",
+  "c": {
+   "bg": "#1d2021",
+   "card": "#3c3836",
+   "line": "#665c54",
+   "tx": "#ebdbb2",
+   "hi": "#fbf1c7",
+   "dim": "#bdae93",
+   "acc": "#fabd2f",
+   "acc2": "#83a598",
+   "warn": "#fb4934"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#1d2021",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#282828",
+    "use": "Panels, island content, menus",
+    "cr": "1,1 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#3c3836",
+    "use": "Tiles and module windows",
+    "cr": "1,4 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#665c54",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "2,5 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#ebdbb2",
+    "use": "Body text and values",
+    "cr": "12,0 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#fbf1c7",
+    "use": "Headings, big numbers",
+    "cr": "14,5 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#bdae93",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "7,5 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#fabd2f",
+    "use": "Selection, focus, active switches",
+    "cr": "9,7 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#83a598",
+    "use": "Second data series, histories",
+    "cr": "6,1 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#fb4934",
+    "use": "Errors, critical values, recording",
+    "cr": "4,8 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#fe8019",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#83a598",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#ebdbb2",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#8ec07c",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#b8bb26",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#ff7661",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#fabd2f",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#a89984",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#282828",
+   "prompt": "#fe8019",
+   "path": "#83a598",
+   "cmd": "#ebdbb2",
+   "exec": "#8ec07c",
+   "ok": "#b8bb26",
+   "err": "#ff7661",
+   "warn": "#fabd2f",
+   "com": "#a89984"
+  },
+  "x20": [
+   "#6e3a31",
+   "#af3a03",
+   "#985930",
+   "#5e7755",
+   "#c34635",
+   "#737535",
+   "#b16286",
+   "#458588",
+   "#c46a2b",
+   "#b48461",
+   "#919332",
+   "#c09538",
+   "#ff9c5b",
+   "#ff9b89",
+   "#c5c963",
+   "#ffb687",
+   "#ffbdb0",
+   "#bbd9b0",
+   "#fccb6a",
+   "#fbf8f0"
+  ],
+  "info": {
+   "vorbild": "Gruvbox Dark · btop",
+   "bild": "Terminal with tmux and vim",
+   "rahmen": "btop boxes, title in the line",
+   "uhr": "tty-clock made of blocks",
+   "login": "greetd with tuigreet",
+   "deko": "tmux-Rahmen, Zeilennummern, Statuszeile",
+   "stimmung": "warm · retro · ruhig",
+   "licht": "blinkende Schreibmarke"
+  },
+  "stat": {
+   "pal": "145",
+   "avg": "9,1 : 1",
+   "aa": "15 / 18",
+   "temp": "warm",
+   "mode": "dark",
+   "hue": "42°",
+   "aaW": "width: 83%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#1d2021"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#282828"
+   },
+   {
+    "n": "Karte",
+    "hex": "#3c3836"
+   },
+   {
+    "n": "Linie",
+    "hex": "#665c54"
+   },
+   {
+    "n": "Text",
+    "hex": "#ebdbb2"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#fbf1c7"
+   },
+   {
+    "n": "Muted",
+    "hex": "#bdae93"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#fabd2f"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#83a598"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#fb4934"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#fe8019"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#83a598"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#ebdbb2"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#8ec07c"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#b8bb26"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#ff7661"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#fabd2f"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#a89984"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "12,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,5",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "14,5",
+      "lv": "AAA"
+     },
+     {
+      "r": "13,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,2",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "7,5",
+      "lv": "AAA"
+     },
+     {
+      "r": "6,8",
+      "lv": "AA"
+     },
+     {
+      "r": "5,3",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "9,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "6,8",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "6,1",
+      "lv": "AA"
+     },
+     {
+      "r": "5,5",
+      "lv": "AA"
+     },
+     {
+      "r": "4,3",
+      "lv": "large"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "4,8",
+      "lv": "AA"
+     },
+     {
+      "r": "4,3",
+      "lv": "large"
+     },
+     {
+      "r": "3,4",
+      "lv": "large"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "IBM Plex Mono",
+   "hw": 700,
+   "b": "IBM Plex Mono",
+   "bw": 400,
+   "n": "IBM Plex Mono",
+   "nw": 700,
+   "m": "IBM Plex Mono"
+  },
+  "r": 4
+ },
+ {
+  "id": "nord",
+  "name": "Nord",
+  "sub": "Cabin in the snow",
+  "c": {
+   "bg": "#242933",
+   "card": "#3b4252",
+   "line": "#4c566a",
+   "tx": "#d8dee9",
+   "hi": "#eceff4",
+   "dim": "#aeb9cb",
+   "acc": "#88c0d0",
+   "acc2": "#81a1c1",
+   "warn": "#bf616a"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#242933",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#2e3440",
+    "use": "Panels, island content, menus",
+    "cr": "1,2 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#3b4252",
+    "use": "Tiles and module windows",
+    "cr": "1,4 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#4c566a",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "2,0 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#d8dee9",
+    "use": "Body text and values",
+    "cr": "10,8 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#eceff4",
+    "use": "Headings, big numbers",
+    "cr": "12,7 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#aeb9cb",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "7,4 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#88c0d0",
+    "use": "Selection, focus, active switches",
+    "cr": "7,3 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#81a1c1",
+    "use": "Second data series, histories",
+    "cr": "5,4 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#bf616a",
+    "use": "Errors, critical values, recording",
+    "cr": "3,6 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#88c0d0",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#81a1c1",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#d8dee9",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#8fbcbb",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#a6e3a1",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#f2cdcd",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f9e2af",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#9aa5b8",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#2e3440",
+   "prompt": "#88c0d0",
+   "path": "#81a1c1",
+   "cmd": "#d8dee9",
+   "exec": "#8fbcbb",
+   "ok": "#a6e3a1",
+   "err": "#f2cdcd",
+   "warn": "#f9e2af",
+   "com": "#9aa5b8"
+  },
+  "x20": [
+   "#4e6069",
+   "#616772",
+   "#75647a",
+   "#526d8f",
+   "#616e88",
+   "#617b81",
+   "#747983",
+   "#907690",
+   "#5e81ac",
+   "#6b849f",
+   "#878c95",
+   "#75979a",
+   "#709aa9",
+   "#b48ead",
+   "#c3a4bd",
+   "#d2bacd",
+   "#c2c6cd",
+   "#bcd7d6",
+   "#b8d9e3",
+   "#e1d1de"
+  ],
+  "info": {
+   "vorbild": "Nord-Palette",
+   "bild": "Cabin in the snow",
+   "rahmen": "Cabin window with title bar",
+   "uhr": "thin, large, clear",
+   "login": "Karussell",
+   "deko": "Polarlicht, Eiszapfen, Schneeflocken, Tannen",
+   "stimmung": "cool · quiet · soft",
+   "licht": "Polarlicht-Linie, Rauch"
+  },
+  "stat": {
+   "pal": "134",
+   "avg": "7,8 : 1",
+   "aa": "14 / 18",
+   "temp": "cool",
+   "mode": "dark",
+   "hue": "193°",
+   "aaW": "width: 78%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#242933"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#2e3440"
+   },
+   {
+    "n": "Karte",
+    "hex": "#3b4252"
+   },
+   {
+    "n": "Linie",
+    "hex": "#4c566a"
+   },
+   {
+    "n": "Text",
+    "hex": "#d8dee9"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#eceff4"
+   },
+   {
+    "n": "Muted",
+    "hex": "#aeb9cb"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#88c0d0"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#81a1c1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#bf616a"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#88c0d0"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#81a1c1"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#d8dee9"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#8fbcbb"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#a6e3a1"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#f2cdcd"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#f9e2af"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#9aa5b8"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "10,8",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "7,4",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "12,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,8",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,7",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "7,4",
+      "lv": "AAA"
+     },
+     {
+      "r": "6,3",
+      "lv": "AA"
+     },
+     {
+      "r": "5,1",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "7,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "6,2",
+      "lv": "AA"
+     },
+     {
+      "r": "5,0",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "5,4",
+      "lv": "AA"
+     },
+     {
+      "r": "4,6",
+      "lv": "AA"
+     },
+     {
+      "r": "3,7",
+      "lv": "large"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "3,6",
+      "lv": "large"
+     },
+     {
+      "r": "3,1",
+      "lv": "large"
+     },
+     {
+      "r": "2,5",
+      "lv": "nein"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Manrope",
+   "hw": 600,
+   "b": "Manrope",
+   "bw": 500,
+   "n": "Manrope",
+   "nw": 600,
+   "m": "Source Code Pro"
+  },
+  "r": 8
+ },
+ {
+  "id": "minecraft",
+  "name": "Blockwelt",
+  "sub": "Inventory made of blocks",
+  "c": {
+   "bg": "#101b17",
+   "card": "#373737",
+   "line": "#000000",
+   "tx": "#e0e0e0",
+   "hi": "#ffffff",
+   "dim": "#d2d2d2",
+   "acc": "#7ccf44",
+   "acc2": "#ffd84a",
+   "warn": "#ff7a50"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#101b17",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#c6c6c6",
+    "use": "Panels, island content, menus",
+    "cr": "10,3 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#373737",
+    "use": "Tiles and module windows",
+    "cr": "1,5 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#000000",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "1,2 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#e0e0e0",
+    "use": "Body text and values",
+    "cr": "13,4 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#ffffff",
+    "use": "Headings, big numbers",
+    "cr": "17,6 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#d2d2d2",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "11,7 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#7ccf44",
+    "use": "Selection, focus, active switches",
+    "cr": "9,1 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#ffd84a",
+    "use": "Second data series, histories",
+    "cr": "12,7 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#ff7a50",
+    "use": "Errors, critical values, recording",
+    "cr": "6,8 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#ffd84a",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#8aaff2",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#e0e0e0",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#5fe6d6",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#7ccf44",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#ff5555",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#ff7a10",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#9a9a9a",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#101b17",
+   "prompt": "#ffd84a",
+   "path": "#8aaff2",
+   "cmd": "#e0e0e0",
+   "exec": "#5fe6d6",
+   "ok": "#7ccf44",
+   "err": "#ff5555",
+   "warn": "#ff7a10",
+   "com": "#9a9a9a"
+  },
+  "x20": [
+   "#16300c",
+   "#5e2b25",
+   "#4f337f",
+   "#174978",
+   "#59572e",
+   "#b02a1e",
+   "#825314",
+   "#386c28",
+   "#336f80",
+   "#8a3ce0",
+   "#e01818",
+   "#b65a0e",
+   "#b85c56",
+   "#3f76e4",
+   "#9b7653",
+   "#9f6ae9",
+   "#b691f1",
+   "#baa642",
+   "#9dc38b",
+   "#e6c08c"
+  ],
+  "info": {
+   "vorbild": "Blockwelt-Spiel",
+   "bild": "Inventory made of blocks",
+   "rahmen": "Inventory window with pixel edges",
+   "uhr": "Grass blocks 3×5",
+   "login": "Profile choice like the multiplayer list",
+   "deko": "Herzen, Hunger, XP, Wolken, Fackeln",
+   "stimmung": "playful · pixelated · bright",
+   "licht": "Verzauberungs-Schimmer"
+  },
+  "stat": {
+   "pal": "220",
+   "avg": "11,9 : 1",
+   "aa": "12 / 18",
+   "temp": "warm",
+   "mode": "dark",
+   "hue": "96°",
+   "aaW": "width: 67%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#101b17"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#c6c6c6"
+   },
+   {
+    "n": "Karte",
+    "hex": "#373737"
+   },
+   {
+    "n": "Linie",
+    "hex": "#000000"
+   },
+   {
+    "n": "Text",
+    "hex": "#e0e0e0"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#ffffff"
+   },
+   {
+    "n": "Muted",
+    "hex": "#d2d2d2"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#7ccf44"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#ffd84a"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#ff7a50"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#ffd84a"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#8aaff2"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#e0e0e0"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#5fe6d6"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#7ccf44"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#ff5555"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#ff7a10"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#9a9a9a"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "13,4",
+      "lv": "AAA"
+     },
+     {
+      "r": "1,3",
+      "lv": "nein"
+     },
+     {
+      "r": "9,0",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "17,6",
+      "lv": "AAA"
+     },
+     {
+      "r": "1,7",
+      "lv": "nein"
+     },
+     {
+      "r": "11,9",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "11,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "1,1",
+      "lv": "nein"
+     },
+     {
+      "r": "7,9",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "9,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "1,1",
+      "lv": "nein"
+     },
+     {
+      "r": "6,2",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "12,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "1,2",
+      "lv": "nein"
+     },
+     {
+      "r": "8,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "6,8",
+      "lv": "AA"
+     },
+     {
+      "r": "1,5",
+      "lv": "nein"
+     },
+     {
+      "r": "4,6",
+      "lv": "AA"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Pixelify Sans",
+   "hw": 400,
+   "b": "Pixelify Sans",
+   "bw": 400,
+   "n": "Pixelify Sans",
+   "nw": 400,
+   "m": "Monocraft"
+  },
+  "r": 0
+ },
+ {
+  "id": "catppuccin",
+  "name": "Catppuccin",
+  "sub": "Sammelalbum in Pastell",
+  "c": {
+   "bg": "#11111b",
+   "card": "#313244",
+   "line": "#45475a",
+   "tx": "#bac2de",
+   "hi": "#cdd6f4",
+   "dim": "#a6adc8",
+   "acc": "#cba6f7",
+   "acc2": "#f5c2e7",
+   "warn": "#f38ba8"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#11111b",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#1e1e2e",
+    "use": "Panels, island content, menus",
+    "cr": "1,1 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#313244",
+    "use": "Tiles and module windows",
+    "cr": "1,5 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#45475a",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "2,1 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#bac2de",
+    "use": "Body text and values",
+    "cr": "10,6 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#cdd6f4",
+    "use": "Headings, big numbers",
+    "cr": "13,0 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#a6adc8",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "8,4 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#cba6f7",
+    "use": "Selection, focus, active switches",
+    "cr": "9,2 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#f5c2e7",
+    "use": "Second data series, histories",
+    "cr": "12,3 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f38ba8",
+    "use": "Errors, critical values, recording",
+    "cr": "8,1 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#cba6f7",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#89b4fa",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#cdd6f4",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#94e2d5",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#a6e3a1",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#f38ba8",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f9e2af",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#9399b3",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#1e1e2e",
+   "prompt": "#cba6f7",
+   "path": "#89b4fa",
+   "cmd": "#cdd6f4",
+   "exec": "#94e2d5",
+   "ok": "#a6e3a1",
+   "err": "#f38ba8",
+   "warn": "#f9e2af",
+   "com": "#9399b3"
+  },
+  "x20": [
+   "#634e4e",
+   "#495c56",
+   "#8c586e",
+   "#776496",
+   "#578090",
+   "#64846c",
+   "#8e8374",
+   "#6c8bc2",
+   "#bd8b71",
+   "#e78284",
+   "#6da8b7",
+   "#81ad84",
+   "#bcac8e",
+   "#f5a97f",
+   "#74c7ec",
+   "#eebebe",
+   "#bbeaf3",
+   "#caefc7",
+   "#ffe8ed",
+   "#eefaec"
+  ],
+  "info": {
+   "vorbild": "Catppuccin Mocha",
+   "bild": "Sammelalbum in Pastell",
+   "rahmen": "soft cards with stickers",
+   "uhr": "Gradient with sticker",
+   "login": "Carousel with cat ears",
+   "deko": "Klebeband, Funkeln, Herzen, Pfoten",
+   "stimmung": "soft · friendly · pastel",
+   "licht": "Pastell-Verlaufsrand"
+  },
+  "stat": {
+   "pal": "160",
+   "avg": "10,3 : 1",
+   "aa": "18 / 18",
+   "temp": "cool",
+   "mode": "dark",
+   "hue": "267°",
+   "aaW": "width: 100%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#11111b"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#1e1e2e"
+   },
+   {
+    "n": "Karte",
+    "hex": "#313244"
+   },
+   {
+    "n": "Linie",
+    "hex": "#45475a"
+   },
+   {
+    "n": "Text",
+    "hex": "#bac2de"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#cdd6f4"
+   },
+   {
+    "n": "Muted",
+    "hex": "#a6adc8"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#cba6f7"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#f5c2e7"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f38ba8"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#cba6f7"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#89b4fa"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#cdd6f4"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#94e2d5"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#a6e3a1"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#f38ba8"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#f9e2af"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#9399b3"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "10,6",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "7,1",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "13,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "11,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,7",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "8,4",
+      "lv": "AAA"
+     },
+     {
+      "r": "7,4",
+      "lv": "AAA"
+     },
+     {
+      "r": "5,6",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "9,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "6,2",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "12,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,2",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "8,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "7,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "5,4",
+      "lv": "AA"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Nunito",
+   "hw": 700,
+   "b": "Nunito",
+   "bw": 500,
+   "n": "Nunito",
+   "nw": 700,
+   "m": "Victor Mono"
+  },
+  "r": 10
+ },
+ {
+  "id": "gothic",
+  "name": "Gothic",
+  "sub": "Kathedrale in Silber",
+  "c": {
+   "bg": "#0b0809",
+   "card": "#1a0a0c",
+   "line": "#8a8f98",
+   "tx": "#c9ced6",
+   "hi": "#f2f4f7",
+   "dim": "#b5bac2",
+   "acc": "#c9ced6",
+   "acc2": "#f26a80",
+   "warn": "#9e1424"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#0b0809",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#120b09",
+    "use": "Panels, island content, menus",
+    "cr": "1,0 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#1a0a0c",
+    "use": "Tiles and module windows",
+    "cr": "1,0 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#8a8f98",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "6,1 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#c9ced6",
+    "use": "Body text and values",
+    "cr": "12,6 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#f2f4f7",
+    "use": "Headings, big numbers",
+    "cr": "18,1 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#b5bac2",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "10,2 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#c9ced6",
+    "use": "Selection, focus, active switches",
+    "cr": "12,6 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#f26a80",
+    "use": "Second data series, histories",
+    "cr": "6,8 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#9e1424",
+    "use": "Errors, critical values, recording",
+    "cr": "2,4 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#f26a80",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#e6dccb",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#c9ced6",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#d9dde3",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#aaaaae",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#f06478",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#fab387",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#8a8688",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#0b0809",
+   "prompt": "#f26a80",
+   "path": "#e6dccb",
+   "cmd": "#c9ced6",
+   "exec": "#d9dde3",
+   "ok": "#aaaaae",
+   "err": "#f06478",
+   "warn": "#fab387",
+   "com": "#8a8688"
+  },
+  "x20": [
+   "#4a0606",
+   "#41151a",
+   "#322a25",
+   "#6a0f09",
+   "#6b1a2a",
+   "#2f3d34",
+   "#8a0303",
+   "#484448",
+   "#8a1530",
+   "#8b4850",
+   "#c1121f",
+   "#a6463b",
+   "#6b6669",
+   "#d7263d",
+   "#d3554e",
+   "#a97478",
+   "#c0756a",
+   "#e38279",
+   "#d7a29a",
+   "#f0c9c9"
+  ],
+  "info": {
+   "vorbild": "Kathedrale",
+   "bild": "Silver and red in the dark",
+   "rahmen": "eingezogene Ecken, Doppellinie, Rubrik",
+   "uhr": "Cormorant Garamond with Roman date",
+   "login": "Carousel under arches",
+   "deko": "Vines, quatrefoils, pointed arches",
+   "stimmung": "serious · noble · dark",
+   "licht": "Dornenranke, rote Raute"
+  },
+  "stat": {
+   "pal": "160",
+   "avg": "10,5 : 1",
+   "aa": "15 / 18",
+   "temp": "warm",
+   "mode": "dark",
+   "hue": "217°",
+   "aaW": "width: 83%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#0b0809"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#120b09"
+   },
+   {
+    "n": "Karte",
+    "hex": "#1a0a0c"
+   },
+   {
+    "n": "Linie",
+    "hex": "#8a8f98"
+   },
+   {
+    "n": "Text",
+    "hex": "#c9ced6"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#f2f4f7"
+   },
+   {
+    "n": "Muted",
+    "hex": "#b5bac2"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#c9ced6"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#f26a80"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#9e1424"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#f26a80"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#e6dccb"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#c9ced6"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#d9dde3"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#aaaaae"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#f06478"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#fab387"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#8a8688"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "12,6",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,2",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "18,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "17,7",
+      "lv": "AAA"
+     },
+     {
+      "r": "17,4",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "10,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,9",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "12,6",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,2",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "6,8",
+      "lv": "AA"
+     },
+     {
+      "r": "6,6",
+      "lv": "AA"
+     },
+     {
+      "r": "6,5",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "2,4",
+      "lv": "nein"
+     },
+     {
+      "r": "2,4",
+      "lv": "nein"
+     },
+     {
+      "r": "2,4",
+      "lv": "nein"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Cormorant Garamond",
+   "hw": 700,
+   "b": "Cormorant Garamond",
+   "bw": 600,
+   "n": "Cormorant Garamond",
+   "nw": 400,
+   "m": "Courier Prime"
+  },
+  "r": 0
+ },
+ {
+  "id": "nothing",
+  "name": "Nothing",
+  "sub": "Punktmatrix in Schwarz",
+  "c": {
+   "bg": "#000000",
+   "card": "#1c1c1c",
+   "line": "#2a2a2a",
+   "tx": "#d0d0d0",
+   "hi": "#ffffff",
+   "dim": "#8a8a8a",
+   "acc": "#f2f2f2",
+   "acc2": "#9a9a9a",
+   "warn": "#d71921"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#000000",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#111111",
+    "use": "Panels, island content, menus",
+    "cr": "1,1 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#1c1c1c",
+    "use": "Tiles and module windows",
+    "cr": "1,2 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#2a2a2a",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "1,5 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#d0d0d0",
+    "use": "Body text and values",
+    "cr": "13,6 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#ffffff",
+    "use": "Headings, big numbers",
+    "cr": "21,0 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#8a8a8a",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "6,1 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#f2f2f2",
+    "use": "Selection, focus, active switches",
+    "cr": "18,8 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#9a9a9a",
+    "use": "Second data series, histories",
+    "cr": "7,5 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#d71921",
+    "use": "Errors, critical values, recording",
+    "cr": "4,1 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#ff5a4f",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#d0d0d0",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#f2f2f2",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#bdbdbd",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#dedede",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#ff8173",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#ffa296",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#8a8a8a",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#000000",
+   "prompt": "#ff5a4f",
+   "path": "#d0d0d0",
+   "cmd": "#f2f2f2",
+   "exec": "#bdbdbd",
+   "ok": "#dedede",
+   "err": "#ff8173",
+   "warn": "#ffa296",
+   "com": "#8a8a8a"
+  },
+  "x20": [
+   "#300102",
+   "#3a0e0b",
+   "#5e0508",
+   "#71231e",
+   "#920d13",
+   "#484848",
+   "#4a4a4a",
+   "#505050",
+   "#575757",
+   "#5a5a5a",
+   "#5c5c5c",
+   "#ae3b33",
+   "#636363",
+   "#6b6b6b",
+   "#e55b52",
+   "#f1877d",
+   "#f9b0a7",
+   "#ffc2b9",
+   "#fed8d3",
+   "#ffe1dc"
+  ],
+  "info": {
+   "vorbild": "Nothing-Design",
+   "bild": "Punktmatrix in Schwarz",
+   "rahmen": "flache Widgets, Punkt-Titel",
+   "uhr": "Dot matrix with red colon",
+   "login": "Carousel with glyph ring",
+   "deko": "Punktfelder, Glyph-Streifen, Technik-Text",
+   "stimmung": "klar · reduziert · grafisch",
+   "licht": "Glyph-Lichtstreifen"
+  },
+  "stat": {
+   "pal": "131",
+   "avg": "11,8 : 1",
+   "aa": "15 / 18",
+   "temp": "warm",
+   "mode": "dark",
+   "hue": "0°",
+   "aaW": "width: 83%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#000000"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#111111"
+   },
+   {
+    "n": "Karte",
+    "hex": "#1c1c1c"
+   },
+   {
+    "n": "Linie",
+    "hex": "#2a2a2a"
+   },
+   {
+    "n": "Text",
+    "hex": "#d0d0d0"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#ffffff"
+   },
+   {
+    "n": "Muted",
+    "hex": "#8a8a8a"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#f2f2f2"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#9a9a9a"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#d71921"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#ff5a4f"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#d0d0d0"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#f2f2f2"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#bdbdbd"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#dedede"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#ff8173"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#ffa296"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#8a8a8a"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "13,6",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "11,0",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "21,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "18,9",
+      "lv": "AAA"
+     },
+     {
+      "r": "17,0",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "6,1",
+      "lv": "AA"
+     },
+     {
+      "r": "5,5",
+      "lv": "AA"
+     },
+     {
+      "r": "4,9",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "18,8",
+      "lv": "AAA"
+     },
+     {
+      "r": "16,9",
+      "lv": "AAA"
+     },
+     {
+      "r": "15,2",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "7,5",
+      "lv": "AAA"
+     },
+     {
+      "r": "6,7",
+      "lv": "AA"
+     },
+     {
+      "r": "6,1",
+      "lv": "AA"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "4,1",
+      "lv": "large"
+     },
+     {
+      "r": "3,6",
+      "lv": "large"
+     },
+     {
+      "r": "3,3",
+      "lv": "large"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Doto",
+   "hw": 900,
+   "b": "Space Grotesk",
+   "bw": 400,
+   "n": "Doto",
+   "nw": 900,
+   "m": "Space Grotesk"
+  },
+  "r": 12
+ },
+ {
+  "id": "matugen",
+  "name": "Matugen",
+  "sub": "Material You from the picture",
+  "c": {
+   "bg": "#0f0d13",
+   "card": "#211f26",
+   "line": "#49454f",
+   "tx": "#cac4d0",
+   "hi": "#e6e0e9",
+   "dim": "#b4afbd",
+   "acc": "#d0bcff",
+   "acc2": "#efb8c8",
+   "warn": "#f2b8b5"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#0f0d13",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#1d1b20",
+    "use": "Panels, island content, menus",
+    "cr": "1,1 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#211f26",
+    "use": "Tiles and module windows",
+    "cr": "1,2 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#49454f",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "2,1 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#cac4d0",
+    "use": "Body text and values",
+    "cr": "11,3 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#e6e0e9",
+    "use": "Headings, big numbers",
+    "cr": "14,9 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#b4afbd",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "9,0 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#d0bcff",
+    "use": "Selection, focus, active switches",
+    "cr": "11,3 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#efb8c8",
+    "use": "Second data series, histories",
+    "cr": "11,4 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f2b8b5",
+    "use": "Errors, critical values, recording",
+    "cr": "11,3 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#d0bcff",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#a8c7ff",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#e6e0e9",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#efb8c8",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#9fd49a",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#f2b8b5",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f2d36e",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#938f99",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#1d1b20",
+   "prompt": "#d0bcff",
+   "path": "#a8c7ff",
+   "cmd": "#e6e0e9",
+   "exec": "#efb8c8",
+   "ok": "#9fd49a",
+   "err": "#f2b8b5",
+   "warn": "#f2d36e",
+   "com": "#938f99"
+  },
+  "x20": [
+   "#47204f",
+   "#00390f",
+   "#492532",
+   "#381e72",
+   "#3c2f00",
+   "#4b2800",
+   "#690005",
+   "#00315f",
+   "#601410",
+   "#00373a",
+   "#2e2a74",
+   "#36343b",
+   "#633b48",
+   "#4f378b",
+   "#a0cfd2",
+   "#ffb874",
+   "#ffb4ab",
+   "#e9b6f2",
+   "#ffd8e4",
+   "#eaddff"
+  ],
+  "info": {
+   "vorbild": "Material You",
+   "bild": "Colors from the picture",
+   "rahmen": "M3 groups, outer corners round",
+   "uhr": "two lines like Android",
+   "login": "Carousel with M3 shapes",
+   "deko": "schwebende M3-Formen, Welle",
+   "stimmung": "modern · rund · tonal",
+   "licht": "tonal surfaces, shapes"
+  },
+  "stat": {
+   "pal": "96",
+   "avg": "11,5 : 1",
+   "aa": "18 / 18",
+   "temp": "warm",
+   "mode": "dark",
+   "hue": "258°",
+   "aaW": "width: 100%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#0f0d13"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#1d1b20"
+   },
+   {
+    "n": "Karte",
+    "hex": "#211f26"
+   },
+   {
+    "n": "Linie",
+    "hex": "#49454f"
+   },
+   {
+    "n": "Text",
+    "hex": "#cac4d0"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#e6e0e9"
+   },
+   {
+    "n": "Muted",
+    "hex": "#b4afbd"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#d0bcff"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#efb8c8"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f2b8b5"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#d0bcff"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#a8c7ff"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#e6e0e9"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#efb8c8"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#9fd49a"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#f2b8b5"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#f2d36e"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#938f99"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "11,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "14,9",
+      "lv": "AAA"
+     },
+     {
+      "r": "13,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "9,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "7,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "11,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "11,4",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "11,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,5",
+      "lv": "AAA"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Google Sans Flex",
+   "hw": 600,
+   "b": "Google Sans Flex",
+   "bw": 500,
+   "n": "Google Sans Flex",
+   "nw": 600,
+   "m": "Google Sans Code"
+  },
+  "r": 14
+ },
+ {
+  "id": "clean",
+  "name": "Clean",
+  "sub": "Black and one color",
+  "c": {
+   "bg": "#0f0d13",
+   "card": "#211f26",
+   "line": "#49454f",
+   "tx": "#cac4d0",
+   "hi": "#e6e0e9",
+   "dim": "#b4afbd",
+   "acc": "#d0bcff",
+   "acc2": "#efb8c8",
+   "warn": "#f2b8b5"
+  },
+  "roles": [
+   {
+    "n": "Hintergrund",
+    "hex": "#0f0d13",
+    "use": "Surface behind dashboard and windows",
+    "cr": "Basis"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#1d1b20",
+    "use": "Panels, island content, menus",
+    "cr": "1,1 : 1"
+   },
+   {
+    "n": "Karte",
+    "hex": "#211f26",
+    "use": "Tiles and module windows",
+    "cr": "1,2 : 1"
+   },
+   {
+    "n": "Linie",
+    "hex": "#49454f",
+    "use": "Rahmen, Trennlinien, Raster",
+    "cr": "2,1 : 1"
+   },
+   {
+    "n": "Text",
+    "hex": "#cac4d0",
+    "use": "Body text and values",
+    "cr": "11,3 : 1"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#e6e0e9",
+    "use": "Headings, big numbers",
+    "cr": "14,9 : 1"
+   },
+   {
+    "n": "Muted",
+    "hex": "#b4afbd",
+    "use": "Beschriftungen, Einheiten, Hinweise",
+    "cr": "9,0 : 1"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#d0bcff",
+    "use": "Selection, focus, active switches",
+    "cr": "11,3 : 1"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#efb8c8",
+    "use": "Second data series, histories",
+    "cr": "11,4 : 1"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f2b8b5",
+    "use": "Errors, critical values, recording",
+    "cr": "11,3 : 1"
+   }
+  ],
+  "termL": [
+   {
+    "n": "Prompt",
+    "hex": "#d0bcff",
+    "use": "User and host before the prompt"
+   },
+   {
+    "n": "Pfad",
+    "hex": "#a8c7ff",
+    "use": "Current folder, folders in ls"
+   },
+   {
+    "n": "Befehl",
+    "hex": "#e6e0e9",
+    "use": "Eingegebener Text, normale Ausgabe"
+   },
+   {
+    "n": "Executable",
+    "hex": "#efb8c8",
+    "use": "Programs and scripts"
+   },
+   {
+    "n": "Erfolg",
+    "hex": "#9fd49a",
+    "use": "Done, new lines in git"
+   },
+   {
+    "n": "Error",
+    "hex": "#f2b8b5",
+    "use": "Error messages, deleted lines"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f2d36e",
+    "use": "Warnings, changed files"
+   },
+   {
+    "n": "Kommentar",
+    "hex": "#938f99",
+    "use": "Kommentare, Zeiten, Nebensachen"
+   }
+  ],
+  "term": {
+   "bg": "#1d1b20",
+   "prompt": "#d0bcff",
+   "path": "#a8c7ff",
+   "cmd": "#e6e0e9",
+   "exec": "#efb8c8",
+   "ok": "#9fd49a",
+   "err": "#f2b8b5",
+   "warn": "#f2d36e",
+   "com": "#938f99"
+  },
+  "x20": [
+   "#47204f",
+   "#00390f",
+   "#492532",
+   "#381e72",
+   "#3c2f00",
+   "#4b2800",
+   "#690005",
+   "#00315f",
+   "#601410",
+   "#00373a",
+   "#2e2a74",
+   "#36343b",
+   "#633b48",
+   "#4f378b",
+   "#a0cfd2",
+   "#ffb874",
+   "#ffb4ab",
+   "#e9b6f2",
+   "#ffd8e4",
+   "#eaddff"
+  ],
+  "info": {
+   "vorbild": "Matugen, down to the essentials",
+   "bild": "Wallpaper, Grundfarbe als Akzent",
+   "rahmen": "none",
+   "uhr": "two lines like Android",
+   "login": "Carousel with M3 shapes",
+   "deko": "none",
+   "stimmung": "schwarz · ruhig · schlicht",
+   "licht": "none, no effects"
+  },
+  "stat": {
+   "pal": "96",
+   "avg": "11,5 : 1",
+   "aa": "18 / 18",
+   "temp": "warm",
+   "mode": "dark",
+   "hue": "258°",
+   "aaW": "width: 100%"
+  },
+  "wheel": [
+   {
+    "n": "Hintergrund",
+    "hex": "#0f0d13"
+   },
+   {
+    "n": "Fläche",
+    "hex": "#1d1b20"
+   },
+   {
+    "n": "Karte",
+    "hex": "#211f26"
+   },
+   {
+    "n": "Linie",
+    "hex": "#49454f"
+   },
+   {
+    "n": "Text",
+    "hex": "#cac4d0"
+   },
+   {
+    "n": "Text bright",
+    "hex": "#e6e0e9"
+   },
+   {
+    "n": "Muted",
+    "hex": "#b4afbd"
+   },
+   {
+    "n": "Akzent",
+    "hex": "#d0bcff"
+   },
+   {
+    "n": "Akzent 2",
+    "hex": "#efb8c8"
+   },
+   {
+    "n": "Warnung",
+    "hex": "#f2b8b5"
+   },
+   {
+    "n": "Terminal · Prompt",
+    "hex": "#d0bcff"
+   },
+   {
+    "n": "Terminal · Pfad",
+    "hex": "#a8c7ff"
+   },
+   {
+    "n": "Terminal · Befehl",
+    "hex": "#e6e0e9"
+   },
+   {
+    "n": "Terminal · executable",
+    "hex": "#efb8c8"
+   },
+   {
+    "n": "Terminal · Erfolg",
+    "hex": "#9fd49a"
+   },
+   {
+    "n": "Terminal · error",
+    "hex": "#f2b8b5"
+   },
+   {
+    "n": "Terminal · Warnung",
+    "hex": "#f2d36e"
+   },
+   {
+    "n": "Terminal · Kommentar",
+    "hex": "#938f99"
+   }
+  ],
+  "cm": [
+   {
+    "n": "Text",
+    "v": [
+     {
+      "r": "11,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Text bright",
+    "v": [
+     {
+      "r": "14,9",
+      "lv": "AAA"
+     },
+     {
+      "r": "13,2",
+      "lv": "AAA"
+     },
+     {
+      "r": "12,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Muted",
+    "v": [
+     {
+      "r": "9,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "8,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "7,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent",
+    "v": [
+     {
+      "r": "11,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Akzent 2",
+    "v": [
+     {
+      "r": "11,4",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,1",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,6",
+      "lv": "AAA"
+     }
+    ]
+   },
+   {
+    "n": "Warnung",
+    "v": [
+     {
+      "r": "11,3",
+      "lv": "AAA"
+     },
+     {
+      "r": "10,0",
+      "lv": "AAA"
+     },
+     {
+      "r": "9,5",
+      "lv": "AAA"
+     }
+    ]
+   }
+  ],
+  "font": {
+   "h": "Google Sans Flex",
+   "hw": 600,
+   "b": "Google Sans Flex",
+   "bw": 500,
+   "n": "Google Sans Flex",
+   "nw": 600,
+   "m": "Google Sans Code"
+  },
+  "r": 14,
+  "base": "matugen"
+ }
+]

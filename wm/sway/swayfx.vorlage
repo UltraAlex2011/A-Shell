@@ -1,0 +1,10 @@
+# Nur fuer SwayFX: runde Ecken, Schatten, Blur aus dem Theme.
+# Erzeugt von wm/bauen.py - normales Sway bekommt die Datei nicht.
+corner_radius @@ECKEN@@
+shadows @@SCHATTEN_AN@@
+shadow_blur_radius @@SCHATTEN_GROESSE@@
+shadow_offset @@SCHATTEN_X@@ @@SCHATTEN_Y@@
+shadow_color @@SCHATTEN@@
+blur @@BLUR_AN@@
+blur_passes @@BLUR_DURCHGAENGE@@
+blur_radius @@BLUR_GROESSE@@

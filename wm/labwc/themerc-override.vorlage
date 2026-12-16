@@ -1,0 +1,8 @@
+# A-Shell: Rahmen in Theme-Farben. Erzeugt von wm/bauen.py
+border.width: @@RAHMEN@@
+window.active.border.color: @@AKTIV_A@@
+window.inactive.border.color: @@INAKTIV@@
+window.active.shadow.color: @@SCHATTEN@@
+window.inactive.shadow.color: @@SCHATTEN@@
+window.active.shadow.size: @@SCHATTEN_GROESSE@@
+window.inactive.shadow.size: @@SCHATTEN_GROESSE@@

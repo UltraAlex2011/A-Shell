@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Turbo",
+  "version": "1.0",
+  "description": "Hands downloads to Turbo (A-Shell): many connections at once instead of one.",
+  "browser_specific_settings": { "gecko": { "id": "turbo@a-shell" } },
+  "permissions": ["downloads", "cookies", "nativeMessaging", "<all_urls>"],
+  "background": { "scripts": ["hintergrund.js"] },
+  "browser_action": {
+    "default_title": "Turbo-Downloads",
+    "default_popup": "popup.html",
+    "default_icon": "symbol.svg"
+  },
+  "icons": { "48": "symbol.svg", "96": "symbol.svg" }
+}

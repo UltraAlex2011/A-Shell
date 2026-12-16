@@ -1,0 +1,9 @@
+# Waechter der A-Shell (system/waechter.py): %i = stuendlich | taeglich
+[Unit]
+Description=A-Shell Waechter (%i)
+
+[Service]
+Type=oneshot
+Nice=19
+IOSchedulingClass=idle
+ExecStart=%h/.config/quickshell/scripts/py %h/A-Shell/system/waechter.py %i

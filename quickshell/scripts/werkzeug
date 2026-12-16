@@ -1,0 +1,19 @@
+#!/bin/sh
+# Fremdes Werkzeug aus der eingefrorenen Laufzeit starten:
+#   werkzeug ffmpeg -i ...
+# (siehe WERKZEUGE in laufzeit-einfrieren.py). Fehlt die eingefrorene Kopie,
+# das vom System.
+LZ="$HOME/.local/share/quickshell-laufzeit/aktuell"
+# Loader je nach Distro; QS_OHNE_LAUFZEIT=1 -> immer das vom System
+# install.sh legt ausserhalb von Arch diese Markierung an (gilt auch, wenn
+# die Sitzung die Umgebungsvariable nicht kennt)
+[ -e "$HOME/.config/a-shell/ohne-laufzeit" ] && QS_OHNE_LAUFZEIT=1
+LOADER=
+for l in /usr/lib/ld-linux-x86-64.so.2 /lib64/ld-linux-x86-64.so.2 /usr/lib64/ld-linux-x86-64.so.2; do
+    [ -x "$l" ] && { LOADER=$l; break; }
+done
+name="$1"; shift
+if [ -z "$QS_OHNE_LAUFZEIT" ] && [ -x "$LZ/bin/$name" ] && [ -n "$LOADER" ]; then
+    exec "$LOADER" --library-path "$LZ/lib" "$LZ/bin/$name" "$@"
+fi
+exec "$name" "$@"

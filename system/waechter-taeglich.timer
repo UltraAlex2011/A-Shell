@@ -1,0 +1,13 @@
+# Veraenderte Systemdateien und bekannte Sicherheitsluecken - einmal am Tag
+[Unit]
+Description=A-Shell Waechter taeglich
+
+[Timer]
+OnStartupSec=15min
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=30min
+Unit=waechter@taeglich.service
+
+[Install]
+WantedBy=timers.target

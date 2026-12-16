@@ -1,0 +1,34 @@
+# This repo is public: music never goes in here (copyright).
+# Keep the music backup somewhere else, e.g. on the stick.
+/stopify-musik/
+*.opus
+*.mp3
+*.flac
+*.ogg
+*.oga
+*.m4a
+*.aac
+*.wav
+*.wma
+*.alac
+*.aiff
+# Not in the repo: the frozen runtime (generated locally, can be rebuilt
+# at any time) and runtime state (settings, notification history).
+/laufzeit/
+/zustand/
+__pycache__/
+*.pyc
+# rewritten by the app theming on every theme change
+Doku/.obsidian/appearance.json
+Doku/.obsidian/snippets/a-shell.css
+Doku/.obsidian/workspace*.json
+
+# written by the app theming (highlight color)
+zen/chrome/a-shell-auswahl.css
+
+# written by the app theming (Neovim palette, watched live)
+nvim/palette.lua
+
+
+# built locally (system/hauptmonitor/start.sh builds it itself)
+/system/hauptmonitor/hauptmonitor
